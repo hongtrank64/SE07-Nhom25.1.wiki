@@ -11,5 +11,5 @@
 1. StudentObject (Sinh viên_Môn học)
 2. Money (Tiền quỹ lớp).
 
-#### Bảng thực thể chi tiết bạn có thể xem ở mục Issues/ Images hoặc 
+#### Bảng thực thể chi tiết bạn có thể xem ở mục Issues/ Images hoặc ở đây:
 ![](https://user-images.githubusercontent.com/92659170/150814742-77e65fdf-f92a-47e8-a899-5ad160657700.png)
